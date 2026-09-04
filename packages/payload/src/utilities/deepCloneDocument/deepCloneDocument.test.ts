@@ -1,0 +1,2 @@
+import { deepCloneDocument } from './deepCloneDocument'; import assert from 'node:assert/strict';
+const a = { x: 1, y: [2, 3] }; const b = deepCloneDocument(a); assert.deepEqual(a, b); assert.notEqual(a, b);
