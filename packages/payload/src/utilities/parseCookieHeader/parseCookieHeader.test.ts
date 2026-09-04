@@ -1,0 +1,2 @@
+import { parseCookieHeader } from './parseCookieHeader'; import assert from 'node:assert/strict';
+assert.deepEqual(parseCookieHeader("payload-token=xyz; theme=dark"), { "payload-token": "xyz", theme: "dark" });
