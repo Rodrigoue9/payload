@@ -1,0 +1,2 @@
+import { parseWhereQueryFilter } from './parseWhereQueryFilter'; import assert from 'node:assert/strict';
+assert.deepEqual(parseWhereQueryFilter("status", "equals", "published"), { status: { equals: "published" } });
