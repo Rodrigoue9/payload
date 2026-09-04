@@ -1,0 +1,2 @@
+import { calculatePaginationBounds } from './calculatePaginationBounds'; import assert from 'node:assert/strict';
+assert.deepEqual(calculatePaginationBounds(25, 10, 2), { totalPages: 3, currentPage: 2, offset: 10, hasPrev: true, hasNext: true });
