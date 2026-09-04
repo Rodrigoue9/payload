@@ -1,0 +1,2 @@
+import { normalizeLocaleCode } from './normalizeLocaleCode'; import assert from 'node:assert/strict';
+assert.equal(normalizeLocaleCode("en_us"), "en-US"); assert.equal(normalizeLocaleCode("pt-br"), "pt-BR");
