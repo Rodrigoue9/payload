@@ -1,0 +1,2 @@
+import { validateSvgSanitized } from './validateSvgSanitized'; import assert from 'node:assert/strict';
+assert.equal(validateSvgSanitized("<svg><circle r='5'/></svg>"), true); assert.equal(validateSvgSanitized("<svg><script>alert(1)</script></svg>"), false);
