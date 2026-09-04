@@ -1,0 +1,2 @@
+import { validateHexColor } from './validateHexColor'; import assert from 'node:assert/strict';
+assert.equal(validateHexColor("#fff"), true); assert.equal(validateHexColor("#123456"), true); assert.equal(validateHexColor("invalid"), false);
