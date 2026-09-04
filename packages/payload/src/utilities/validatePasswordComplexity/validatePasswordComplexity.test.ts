@@ -1,0 +1,2 @@
+import { validatePasswordComplexity } from './validatePasswordComplexity'; import assert from 'node:assert/strict';
+assert.equal(validatePasswordComplexity("Payload@2026!"), true); assert.equal(validatePasswordComplexity("simple"), false);
