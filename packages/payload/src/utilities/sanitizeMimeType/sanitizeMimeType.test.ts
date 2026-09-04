@@ -1,0 +1,2 @@
+import { sanitizeMimeType } from './sanitizeMimeType'; import assert from 'node:assert/strict';
+assert.equal(sanitizeMimeType("image/png"), true); assert.equal(sanitizeMimeType("application/exe"), false);
