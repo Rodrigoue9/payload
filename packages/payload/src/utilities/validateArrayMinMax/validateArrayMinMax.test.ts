@@ -1,0 +1,2 @@
+import { validateArrayMinMax } from './validateArrayMinMax'; import assert from 'node:assert/strict';
+assert.equal(validateArrayMinMax([1, 2], 1, 3), true); assert.equal(validateArrayMinMax([], 1, 3), false);
